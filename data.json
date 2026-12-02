@@ -4,12 +4,12 @@
     "description": "Merupakan suatu kehormatan dan kebahagiaan bagi kami, apabila Bapak/Ibu/Saudara/i berkenan hadir memberikan doa restu kepada kami"
   },
   "theme": {
-    "primary": "#7a2e2e",
-    "accent": "#b8893c",
+    "primary": "#0f194d",
+    "accent": "#101e65",
     "bg": "#fbf6ec",
     "text": "#3b2a20",
     "headingFont": "Cinzel",
-    "scriptFont": "Royal Wedding",
+    "scriptFont": "Australian Mirages Bold",
     "bodyFont": "Cormorant Garamond",
     "ornament": "",
     "ornamentView": {
@@ -148,5 +148,10 @@
       }
     ],
     "credit": ""
+  },
+  "sectionColors": {
+    "sec-verse": "#101e65",
+    "sec-countdown": "#101e65",
+    "sec-cover": "#101e65"
   }
 }
