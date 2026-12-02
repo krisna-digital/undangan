@@ -19,7 +19,7 @@
     }
   },
   "music": {
-    "src": "assets/uploads/lagu-mwg3ss4f5lqs.mp3",
+    "src": "assets/uploads/lagu-mx657flybhjx.mp3",
     "title": ""
   },
   "cover": {
@@ -131,14 +131,6 @@
         "caption": ""
       },
       {
-        "src": "assets/uploads/galeri-mx64ssfs2i4n.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64sskuyd3q.jpg",
-        "caption": ""
-      },
-      {
         "src": "assets/uploads/galeri-mx64sspqby92.jpg",
         "caption": ""
       },
@@ -177,8 +169,8 @@
     ]
   },
   "story": {
-    "title": "",
-    "videoUrl": "",
+    "title": "Our Moment",
+    "videoUrl": "https://drive.google.com/file/d/1U1GbRUIGDagDFX6-rZb88J8CNjKYCVnf/view?usp=sharing",
     "intro": "",
     "items": []
   },
