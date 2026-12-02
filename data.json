@@ -23,7 +23,7 @@
     "title": ""
   },
   "cover": {
-    "image": "assets/uploads/cover-mx5h24x3yu0l.jpg",
+    "image": "assets/uploads/cover-mx64g349pjmk.jpg",
     "eyebrow": "Pawiwahan",
     "title": "Diana & Hendra",
     "dateText": "",
@@ -31,9 +31,9 @@
     "defaultGuest": "",
     "buttonText": "Buka Undangan",
     "imageView": {
-      "zoom": 1.1,
-      "x": -3,
-      "y": -1
+      "zoom": 1.3,
+      "x": 12,
+      "y": -13
     }
   },
   "opening": {
@@ -41,29 +41,29 @@
     "text": "Atas Asung Kertha Wara Nugraha Ida Sang Hyang Widhi Wasa/Tuhan Yang Maha Esa kami bermaksud mengundang Bapak/Ibu/Saudara/i pada Upacara Manusa Yadnya Pawiwahan (Pernikahan) Putra dan Putri kami."
   },
   "groom": {
-    "photo": "assets/uploads/groom-mx5h0skksk3q.jpg",
+    "photo": "assets/uploads/groom-mx64k89z7b50.jpg",
     "name": "I Putu Agus Hendra Kumara",
     "childOf": "Putra pertama dari pasangan",
     "father": "Bapak I Wayan Sujana",
     "mother": "Ibu Ni Made Marwati",
     "address": "Br. Sengguan, Dusun Rukun, Desa Gumbrih, Kecamatan Pekutatan, Jembrana",
     "photoView": {
-      "zoom": 1.9,
-      "x": -21,
-      "y": 6
+      "zoom": 1.45,
+      "x": 4,
+      "y": -17
     }
   },
   "bride": {
-    "photo": "assets/uploads/bride-mx5h1g1e10d2.jpg",
+    "photo": "assets/uploads/bride-mx64ktr9z76p.jpg",
     "name": "Bdn., Ni Luh Putu Diana Puspita Karma Yanti., S.Tr.,Keb",
     "childOf": "Putri pertama dari pasangan",
     "father": "Bapak I Putu Sukarma Yana",
     "mother": "Ibu Ni Wayan Sriyanti",
     "address": "Br. Tunjung, Dusun Serong, Desa Gumbrih, Kecamatan Pekutatan, Jembrana",
     "photoView": {
-      "zoom": 2.2,
-      "x": 10,
-      "y": 16
+      "zoom": 1.45,
+      "x": -10,
+      "y": -19
     }
   },
   "verse": {
@@ -107,34 +107,78 @@
     "title": "Momen Bahagia",
     "photos": [
       {
-        "src": "assets/uploads/galeri-mx5h3vmcq94k.jpg",
+        "src": "assets/uploads/galeri-mx64srmhvjzh.jpg",
         "caption": ""
       },
       {
-        "src": "assets/uploads/galeri-mx5h3vsic015.jpg",
+        "src": "assets/uploads/galeri-mx64srr9bnl5.jpg",
         "caption": ""
       },
       {
-        "src": "assets/uploads/galeri-mx5h3vt7jkp7.jpg",
+        "src": "assets/uploads/galeri-mx64srw6ze36.jpg",
         "caption": ""
       },
       {
-        "src": "assets/uploads/galeri-mx5h41gvv63b.jpg",
+        "src": "assets/uploads/galeri-mx64ss15are3.jpg",
         "caption": ""
       },
       {
-        "src": "assets/uploads/galeri-mx5h41ou814v.jpg",
+        "src": "assets/uploads/galeri-mx64ss60tzvm.jpg",
         "caption": ""
       },
       {
-        "src": "assets/uploads/galeri-mx5h41pkzb29.jpg",
+        "src": "assets/uploads/galeri-mx64ssav725f.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64ssfs2i4n.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64sskuyd3q.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64sspqby92.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64sswx42qu.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64st1rs15a.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64st6ctt3j.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64stawcuwp.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64stgkrg42.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64sthq9os3.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64stjb5hat.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx64stkbyfni.jpg",
         "caption": ""
       }
     ]
   },
   "story": {
     "title": "",
-    "videoUrl": "https://www.youtube.com/watch?v=CGoxTMkNbmQ",
+    "videoUrl": "",
     "intro": "",
     "items": []
   },
@@ -152,14 +196,9 @@
     "text": "Tanpa mengurangi rasa hormat, bagi tamu yang ingin mengirimkan tanda kasih melalui transfer, berikut informasi rekening kami:",
     "accounts": [
       {
-        "bank": "BCA",
-        "number": "1234567890",
-        "name": "contoh"
-      },
-      {
         "bank": "BRI",
-        "number": "0987654321",
-        "name": "contoh"
+        "number": "755001017361536",
+        "name": "NI LUH PUTU DIANA PUSPITA KARMA YANTI"
       }
     ]
   },
