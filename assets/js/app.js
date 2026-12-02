@@ -27,15 +27,18 @@
     return !u || /^(javascript|vbscript|data):/i.test(u) ? '#' : u;
   };
   const safeColor = (c) => (/^#[0-9a-f]{3,8}$/i.test(String(c || '').trim()) ? c.trim() : '');
-  const safeFont = (f) => String(f || '').replace(/[^\w\s-]/g, '').trim();
+  const safeFont = (f) => String(f || '').replace(/[^\w\s&-]/g, '').trim();
   const imageTransform = (v) => { v = v && typeof v === 'object' ? v : {}; const z = Math.min(3, Math.max(1, Number(v.zoom) || 1)); const x = Math.min(50, Math.max(-50, Number(v.x) || 0)); const y = Math.min(50, Math.max(-50, Number(v.y) || 0)); return `transform:translate(${x}%,${y}%) scale(${z});transform-origin:center center`; };
 
   /* ---------- potongan markup ---------- */
   const divider = () => '<div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>';
   /* Ornamen bunga: ganti file assets/img/ornament-1.(svg|png) dan ornament-2.(svg|png).
    * k1 = pojok kiri atas, k2 = pojok kanan bawah. Ukuran & posisi: lihat .kamboja di style.css */
-  const ORNAMENT = { k1: 'assets/img/ornament-1.png', k2: 'assets/img/ornament-1.png' };
-  const flower = (cls) => `<img class="kamboja ${cls}" src="${ORNAMENT[cls]}" alt="" aria-hidden="true">`;
+  const DEFAULT_ORNAMENT = 'assets/img/ornament-1.png';
+  const flower = (cls) => {
+    const custom = state.data && state.data.theme ? src(state.data.theme.ornament) : '';
+    return `<img class="kamboja ${cls}" src="${esc(custom || DEFAULT_ORNAMENT)}" alt="" aria-hidden="true">`;
+  };
   const head = (eyebrow, title) =>
     `<header class="sec-head reveal">${eyebrow ? `<p class="eyebrow">${esc(eyebrow)}</p>` : ''}<h2>${esc(title)}</h2>${divider()}</header>`;
 
@@ -94,9 +97,19 @@
   function events(d) {
     const list = Array.isArray(d.events) ? d.events : [];
     const c = d.closing || {};
+    const namesOf = (e) => (Array.isArray(e.names) ? e.names : e.nama ? [e.nama] : [])
+      .map((n) => String(n || '').trim()).filter(Boolean).slice(0, 10);
     const cards = list
-      .map(
-        (e) => `<div class="card reveal">
+      .map((e, i) => {
+        if (i > 0) {
+          // Acara 2 dst.: hanya nama acara dan nama mempelai/peserta (tanpa jam, alamat, tanggal).
+          const names = namesOf(e);
+          return `<div class="card reveal">
+        ${e.title ? `<h3 class="card-title">${esc(e.title)}</h3>` : ''}
+        ${names.map((n) => `<p class="big event-name">${esc(n)}</p>`).join('')}
+      </div>`;
+        }
+        return `<div class="card reveal">
         ${e.title ? `<h3 class="card-title">${esc(e.title)}</h3>` : ''}
         <p class="label">${esc(e.day)}</p>
         <p class="big">${esc(e.dateText)}</p>
@@ -106,8 +119,8 @@
         <p class="strong">${esc(e.place)}</p>
         <p class="addr">${esc(e.address)}</p>
         ${e.mapUrl ? `<a class="btn small" href="${esc(link(e.mapUrl))}" target="_blank" rel="noopener">Map Lokasi Acara</a>` : ''}
-      </div>`
-      )
+      </div>`;
+      })
       .join('');
     return `<section id="sec-events" class="sec"><div class="wrap">
       ${cards}

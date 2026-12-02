@@ -1,3 +1,11 @@
+/* ---------- font lokal (assets/font) ---------- */
+@font-face { font-family: 'Ananda'; src: url('../font/ananda_2/Ananda%20Personal%20Use.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Ananda Black'; src: url('../font/ananda_2/Ananda%20Black%20Personal%20Use.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Australian Mirages'; src: url('../font/australian_mirages/Australian%20Mirages.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Australian Mirages Bold'; src: url('../font/australian_mirages/Australian%20Mirages%20Bold.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Royal Wedding'; src: url('../font/royal_wedding/RoyalWedding-Regular.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Sephora & Hayden'; src: url('../font/sephora_hayden/Sephora%20%26%20Hayden.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+
 :root {
   --primary: #7a2e2e;
   --accent: #b8893c;
@@ -99,6 +107,7 @@ blockquote { font-style: italic; font-size: 1.08rem; line-height: 1.8; }
 .card-title { font-family: var(--f-head); color: var(--primary); letter-spacing: .08em; margin-bottom: 12px; }
 .label { font-size: .82rem; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin-top: 12px; }
 .big { font-family: var(--f-head); font-size: 1.35rem; color: var(--primary); }
+.event-name { margin-top: 6px; }
 .closing { margin-top: 34px; }
 .closing p { margin-bottom: 12px; }
 .closing .greeting { font-size: 1.15rem; }
