@@ -34,7 +34,7 @@
   const divider = () => '<div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>';
   /* Ornamen bunga: ganti file assets/img/ornament-1.(svg|png) dan ornament-2.(svg|png).
    * k1 = pojok kiri atas, k2 = pojok kanan bawah. Ukuran & posisi: lihat .kamboja di style.css */
-  const ORNAMENT = { k1: 'assets/img/ornament-1.png', k2: 'assets/img/ornament-2.png' };
+  const ORNAMENT = { k1: 'assets/img/ornament-1.png', k2: 'assets/img/ornament-1.png' };
   const flower = (cls) => `<img class="kamboja ${cls}" src="${ORNAMENT[cls]}" alt="" aria-hidden="true">`;
   const head = (eyebrow, title) =>
     `<header class="sec-head reveal">${eyebrow ? `<p class="eyebrow">${esc(eyebrow)}</p>` : ''}<h2>${esc(title)}</h2>${divider()}</header>`;
