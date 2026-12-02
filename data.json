@@ -9,8 +9,14 @@
     "bg": "#fbf6ec",
     "text": "#3b2a20",
     "headingFont": "Cinzel",
-    "scriptFont": "Parisienne",
-    "bodyFont": "Cormorant Garamond"
+    "scriptFont": "Australian Mirages Bold",
+    "bodyFont": "Cormorant Garamond",
+    "ornament": "assets/uploads/ornament-mx5denysvfwb.jpg",
+    "ornamentView": {
+      "zoom": 1,
+      "x": 0,
+      "y": 0
+    }
   },
   "music": {
     "src": "assets/uploads/lagu-mwg3ss4f5lqs.mp3",
@@ -71,7 +77,8 @@
       "timeText": "13.00 WITA - Selesai",
       "place": "Kediaman Mempelai Pria",
       "address": "Br. Sengguan, Dusun Rukun, Desa Gumbrih, Kecamatan Pekutatan, Jembrana",
-      "mapUrl": "https://www.google.com/maps?q=-8.425087928771973,114.87354278564453&z=17&hl=en"
+      "mapUrl": "https://www.google.com/maps?q=-8.425087928771973,114.87354278564453&z=17&hl=en",
+      "nama": ""
     },
     {
       "title": "Mepandes",
@@ -80,7 +87,8 @@
       "timeText": "13.00 WITA - Selesai",
       "place": "",
       "address": "Br. Sengguan, Dusun Rukun, Desa Gumbrih, Kecamatan Pekutatan, Jembrana",
-      "mapUrl": ""
+      "mapUrl": "",
+      "nama": "Ni Kadek Tika Yuni Lestari"
     }
   ],
   "closing": {
