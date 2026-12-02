@@ -9,9 +9,9 @@
     "bg": "#fbf6ec",
     "text": "#3b2a20",
     "headingFont": "Cinzel",
-    "scriptFont": "Australian Mirages Bold",
+    "scriptFont": "Australian Mirages",
     "bodyFont": "Cormorant Garamond",
-    "ornament": "assets/uploads/ornament-mx5denysvfwb.jpg",
+    "ornament": "",
     "ornamentView": {
       "zoom": 1,
       "x": 0,
