@@ -23,7 +23,7 @@
     "title": ""
   },
   "cover": {
-    "image": "",
+    "image": "assets/uploads/cover-mx5h24x3yu0l.jpg",
     "eyebrow": "Pawiwahan",
     "title": "Diana & Hendra",
     "dateText": "",
@@ -31,8 +31,8 @@
     "defaultGuest": "",
     "buttonText": "Buka Undangan",
     "imageView": {
-      "zoom": 2.1,
-      "x": 0,
+      "zoom": 1.1,
+      "x": -3,
       "y": -13
     }
   },
@@ -41,29 +41,29 @@
     "text": "Atas Asung Kertha Wara Nugraha Ida Sang Hyang Widhi Wasa/Tuhan Yang Maha Esa kami bermaksud mengundang Bapak/Ibu/Saudara/i pada Upacara Manusa Yadnya Pawiwahan (Pernikahan) Putra dan Putri kami."
   },
   "groom": {
-    "photo": "",
+    "photo": "assets/uploads/groom-mx5h0skksk3q.jpg",
     "name": "I Putu Agus Hendra Kumara",
     "childOf": "Putra pertama dari pasangan",
     "father": "Bapak I Wayan Sujana",
     "mother": "Ibu Ni Made Marwati",
     "address": "Br. Sengguan, Dusun Rukun, Desa Gumbrih, Kecamatan Pekutatan, Jembrana",
     "photoView": {
-      "zoom": 2.8,
-      "x": -5,
-      "y": -39
+      "zoom": 1.9,
+      "x": -21,
+      "y": 6
     }
   },
   "bride": {
-    "photo": "",
+    "photo": "assets/uploads/bride-mx5h1g1e10d2.jpg",
     "name": "Bdn., Ni Luh Putu Diana Puspita Karma Yanti., S.Tr.,Keb",
     "childOf": "Putri pertama dari pasangan",
     "father": "Bapak I Putu Sukarma Yana",
     "mother": "Ibu Ni Wayan Sriyanti",
     "address": "Br. Tunjung, Dusun Serong, Desa Gumbrih, Kecamatan Pekutatan, Jembrana",
     "photoView": {
-      "zoom": 2.55,
-      "x": -13,
-      "y": -41
+      "zoom": 2.2,
+      "x": 10,
+      "y": 16
     }
   },
   "verse": {
@@ -105,11 +105,36 @@
   },
   "gallery": {
     "title": "Momen Bahagia",
-    "photos": []
+    "photos": [
+      {
+        "src": "assets/uploads/galeri-mx5h3vmcq94k.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx5h3vsic015.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx5h3vt7jkp7.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx5h41gvv63b.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx5h41ou814v.jpg",
+        "caption": ""
+      },
+      {
+        "src": "assets/uploads/galeri-mx5h41pkzb29.jpg",
+        "caption": ""
+      }
+    ]
   },
   "story": {
     "title": "",
-    "videoUrl": "",
+    "videoUrl": "https://www.youtube.com/watch?v=CGoxTMkNbmQ",
     "intro": "",
     "items": []
   },
@@ -122,19 +147,19 @@
     "listUrl": ""
   },
   "gift": {
-    "enabled": false,
+    "enabled": true,
     "title": "Wedding Gift",
     "text": "Tanpa mengurangi rasa hormat, bagi tamu yang ingin mengirimkan tanda kasih melalui transfer, berikut informasi rekening kami:",
     "accounts": [
       {
         "bank": "BCA",
         "number": "1234567890",
-        "name": "I Gede Arya Pratama"
+        "name": "contoh"
       },
       {
         "bank": "BRI",
         "number": "0987654321",
-        "name": "Ni Luh Ayu Lestari"
+        "name": "contoh"
       }
     ]
   },
