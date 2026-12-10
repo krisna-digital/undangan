@@ -23,7 +23,7 @@
     "title": ""
   },
   "cover": {
-    "image": "assets/uploads/cover-mx64g349pjmk.jpg",
+    "image": "",
     "eyebrow": "Pawiwahan",
     "title": "Diana & Hendra",
     "dateText": "",
@@ -41,7 +41,7 @@
     "text": "Atas Asung Kertha Wara Nugraha Ida Sang Hyang Widhi Wasa/Tuhan Yang Maha Esa kami bermaksud mengundang Bapak/Ibu/Saudara/i pada Upacara Manusa Yadnya Pawiwahan (Pernikahan) Putra dan Putri kami."
   },
   "groom": {
-    "photo": "assets/uploads/groom-mx64k89z7b50.jpg",
+    "photo": "",
     "name": "I Putu Agus Hendra Kumara",
     "childOf": "Putra pertama dari pasangan",
     "father": "Bapak I Wayan Sujana",
@@ -54,7 +54,7 @@
     }
   },
   "bride": {
-    "photo": "assets/uploads/bride-mx64ktr9z76p.jpg",
+    "photo": "",
     "name": "Bdn., Ni Luh Putu Diana Puspita Karma Yanti., S.Tr.,Keb",
     "childOf": "Putri pertama dari pasangan",
     "father": "Bapak I Putu Sukarma Yana",
@@ -88,7 +88,10 @@
       "place": "",
       "address": "Br. Sengguan, Dusun Rukun, Desa Gumbrih, Kecamatan Pekutatan, Jembrana",
       "mapUrl": "",
-      "nama": "Ni Kadek Tika Yuni Lestari"
+      "nama": "Ni Kadek Tika Yuni Lestari",
+      "names": [
+        "Ni Kadek Tika Yuni Lestari"
+      ]
     }
   ],
   "closing": {
@@ -105,72 +108,11 @@
   },
   "gallery": {
     "title": "Momen Bahagia",
-    "photos": [
-      {
-        "src": "assets/uploads/galeri-mx64srmhvjzh.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64srr9bnl5.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64srw6ze36.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64ss15are3.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64ss60tzvm.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64ssav725f.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64sspqby92.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64sswx42qu.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64st1rs15a.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64st6ctt3j.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64stawcuwp.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64stgkrg42.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64sthq9os3.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64stjb5hat.jpg",
-        "caption": ""
-      },
-      {
-        "src": "assets/uploads/galeri-mx64stkbyfni.jpg",
-        "caption": ""
-      }
-    ]
+    "photos": []
   },
   "story": {
     "title": "Our Moment",
-    "videoUrl": "assets/uploads/video-mx65p1q93y94.mov",
+    "videoUrl": "",
     "intro": "",
     "items": []
   },
@@ -189,7 +131,7 @@
     "accounts": [
       {
         "bank": "BRI",
-        "number": "755001017361536",
+        "number": "123456789",
         "name": "NI LUH PUTU DIANA PUSPITA KARMA YANTI"
       }
     ]
